@@ -1,0 +1,4 @@
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+body { background:#050505; overflow:hidden; cursor:none; font-family:"DM Mono",monospace; }
+#root { width:100vw; height:100vh; }
+canvas { width:100vw !important; height:100vh !important; display:block; }
